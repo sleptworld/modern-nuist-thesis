@@ -34,7 +34,7 @@
 #let cover-page(info, fonts) = {
   set par(first-line-indent: 0pt, justify: false, leading: leading(1.2), spacing: 0pt)
   let logo = if info.logo == auto { image("../assets/name.svg", width: 279pt, alt: "南京信息工程大学") } else { info.logo }
-  let emblem = if info.emblem == auto { image("../assets/emblem.png", width: 141pt, alt: "南京信息工程大学校徽") } else { info.emblem }
+  let emblem = if info.emblem == auto { image("../assets/emblem.svg", width: 127pt, alt: "南京信息工程大学校徽") } else { info.emblem }
   let hei-bold(body) = text(font: fonts.hei, fake-bold(body))
   let label(name) = [#box(width: 4em, name.clusters().join(h(1fr)))：]
 

@@ -124,6 +124,8 @@ thesis.with(
 
 `template` 目录中的文件使用 MIT-0 许可证，可以自由修改和分发，无需署名；其余文件使用 MIT 许可证，但下列文件除外。
 
-`assets/name.svg`（校名）和 `assets/emblem.png`（校徽）是南京信息工程大学的标识，**不在上述许可证范围内**，权利归其权利人所有，仅供制作本校毕业论文封面使用。
+`assets/name.svg`（校名）和 `assets/emblem.svg`（校徽）是南京信息工程大学的标识，**不在上述许可证范围内**，权利归其权利人所有，仅供制作本校毕业论文封面使用。
 
-The university name and emblem in `assets/` are **not** covered by the MIT or MIT-0 licenses. All rights remain with their respective holder.
+学校在[校园标识](https://www.nuist.edu.cn/xxgk/xybs.htm)页面公开提供标识文件下载；使用时须遵守该页面发布的[《视觉识别系统（VI系统）管理手册》](https://www.nuist.edu.cn/wj/xybs/sjsbxtviglsc.pdf)，不得变形、改色或叠加其他图形。
+
+The university name and emblem in `assets/` are **not** covered by the MIT or MIT-0 licenses. All rights remain with their respective holder. The university publishes these marks on its [visual identity page](https://www.nuist.edu.cn/xxgk/xybs.htm) (in Chinese); their use is subject to the [visual identity manual](https://www.nuist.edu.cn/wj/xybs/sjsbxtviglsc.pdf) linked there.
